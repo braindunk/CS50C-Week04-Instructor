@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<title>CS50C - Week 4 Object Value Example</title>
+</head>
+
+<body>
+  <p id="thing">I am thing.</p>
+
+  <script>
+    // objects, properties and methods
+    // document is a built-in object value of JavaScript in a browser
+     // it has many properties and methods
+    // getElementById() is a method - it calls a function in the object
+    // innerHTML is a property - it holds a value we can read and set in the object
+    document.getElementById('thing').innerHTML ="I am changed by JavaScript dot notation.";
+
+    // we can create our own object values and store them in variables
+    let myobject = {
+      property1: true,
+      property2: "string",
+      number1: 12,
+      fred: function(x) {
+        return x*3;
+      },
+      alert: function(z) {
+        z = "Hello " + z;
+        window.alert(z);
+      }
+    };
+
+    console.log( myobject.fred(11) );
+
+    myobject.alert("class");
+  </script>
+  <noscript>
+    <p>Please enable JavaScript in your browser to see the fun!</p>
+  </noscript>
+</body>
+
+</html>
